@@ -33,7 +33,7 @@ ouster/os_driver:
     # ring at one elevation sees a different slice of the room. Matching a ring scan against a
     # height-band map put the robot in the wrong place. Fixing the transport keeps the map, keeps
     # the obstacle semantics, and gets the rate.
-    udp_profile_lidar: 'RNG15_RFL8_NIR8'
+    udp_profile_lidar: 'RNG19_RFL8_SIG16_NIR16'
     # The driver publishes base_link->os_sensor itself if these are left default, which would
     # place the sensor at the origin. bringup/lidar3d.sh publishes the real CAD mount pose
     # instead, so the driver is told to hang its own frames off os_sensor only.
