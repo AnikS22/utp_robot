@@ -43,7 +43,6 @@ require_ros()
 import rclpy
 import yaml
 from geometry_msgs.msg import Twist
-from nav_msgs.msg import Odometry
 from rclpy.node import Node
 from rclpy.qos import qos_profile_sensor_data
 from sensor_msgs.msg import LaserScan
@@ -432,7 +431,7 @@ def cmd_relocalize(n: Pose, a) -> int:
     before a route. It refuses -- and says why -- when the match is weak, so a bad alignment is
     never silently written over good coordinates.
     """
-    from safety.scan_anchor import accumulate, apply_transform, relocalize, scan_to_points
+    from safety.scan_anchor import accumulate, apply_transform, relocalize
     f = ANCHORS / f"anchor_{a.name}.json"
     if not f.exists():
         print(f"no anchor '{a.name}' -- record one with: waypoints.py anchor {a.name}",

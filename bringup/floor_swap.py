@@ -65,7 +65,6 @@ sys.path.insert(0, str(REPO))
 sys.path.insert(0, str(REPO / "bringup"))
 
 from safety.floor_plan import (  # noqa: E402
-    DOORS, NAV, PRESS, RIDE, SWAP, VERIFY,
     IN_CAR_MIN_FIT_PCT, REQUIRED_MAP_EXTS, check_building, check_itinerary, floors_of,
     handover_gate,
     plan_ride, seed_pose,

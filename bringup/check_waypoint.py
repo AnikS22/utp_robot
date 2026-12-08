@@ -150,14 +150,6 @@ def reach_band(wall_from_base):
     return ARM_Z - dz, ARM_Z + dz
 
 
-def image_row(height_m, wall_from_base, rows=720):
-    """Where a target at that height lands vertically in the frame. rows/2 is the boresight."""
-    d = wall_from_base - CAM_XYZ[0]
-    ang = math.atan2(height_m - CAM_XYZ[2], d) + CAM_PITCH_DOWN_RAD
-    half = math.radians(CAM_VFOV_DEG) / 2.0
-    return rows / 2.0 - (ang / half) * (rows / 2.0)
-
-
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)

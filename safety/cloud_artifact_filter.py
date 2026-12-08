@@ -49,8 +49,6 @@ error this must not make.
 from __future__ import annotations
 
 import os
-import struct
-import sys
 
 IN_TOPIC = os.environ.get("UTP_ART_IN", "/ouster/points")
 OUT_TOPIC = os.environ.get("UTP_ART_OUT", "/ouster/points_clean")

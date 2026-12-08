@@ -72,7 +72,7 @@ from sensor_msgs.msg import Image, LaserScan
 from std_msgs.msg import Bool, String
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "safety"))
-from teleop_guard import HOLD_LEASE_S, WATCHDOG_S, Command, decide   # noqa: E402
+from teleop_guard import HOLD_LEASE_S, Command, decide   # noqa: E402
 
 try:
     import cv2
