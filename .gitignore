@@ -7,6 +7,12 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+# OS and editor junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
 # symlink into the private sim repo (see config/pipeline/README.md)
 config/missions
 .last_address
